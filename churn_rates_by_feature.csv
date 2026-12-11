@@ -1,0 +1,29 @@
+feature,value,customers,churn_rate
+Contract,Month-to-month,3875,42.7
+Contract,One year,1473,11.3
+Contract,Two year,1695,2.8
+tenure_group,0-12 m,2186,47.4
+tenure_group,13-24 m,1024,28.7
+tenure_group,25-48 m,1594,20.4
+tenure_group,49-72 m,2239,9.5
+InternetService,Fiber optic,3096,41.9
+InternetService,DSL,2421,19.0
+InternetService,No,1526,7.4
+PaymentMethod,Electronic check,2365,45.3
+PaymentMethod,Mailed check,1612,19.1
+PaymentMethod,Bank transfer (automatic),1544,16.7
+PaymentMethod,Credit card (automatic),1522,15.2
+TechSupport,No,4999,31.2
+TechSupport,Yes,2044,15.2
+OnlineSecurity,No,5024,31.3
+OnlineSecurity,Yes,2019,14.6
+SeniorCitizen,Yes,1142,41.7
+SeniorCitizen,No,5901,23.6
+PaperlessBilling,Yes,4171,33.6
+PaperlessBilling,No,2872,16.3
+Partner,No,3641,33.0
+Partner,Yes,3402,19.7
+Dependents,No,4933,31.3
+Dependents,Yes,2110,15.5
+gender,Female,3488,26.9
+gender,Male,3555,26.2
